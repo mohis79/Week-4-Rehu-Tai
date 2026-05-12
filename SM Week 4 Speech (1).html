@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room 5 Humanities: Rehu Tai 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Orbitron:wght@400;900&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root { 
+            --bg: #020617; 
+            --primary: #00f3ff; 
+            --secondary: #facc15; 
+            --accent: #ff00ea; 
+        }
+        body { 
+            background-color: #020617; 
+            background-image: radial-gradient(circle at 50% 50%, #0f172a 0%, #020617 100%);
+            font-family: 'Quicksand', sans-serif; 
+            color: white; 
+            min-height: 100vh;
+        }
+        .slide { display: none; animation: slideIn 0.3s ease-out; }
+        .slide.active { display: block; }
+        
+        @keyframes slideIn { 
+            from { opacity: 0; transform: translateY(10px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+
+        .marker { font-family: 'Permanent Marker', cursive; color: var(--secondary); }
+        .orbitron { font-family: 'Orbitron', sans-serif; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+        }
+
+        .btn-nav { 
+            transition: all 0.3s ease; 
+            border: 1px solid rgba(255,255,255,0.1);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+        }
+        .btn-nav.active { 
+            background: var(--primary); 
+            color: #000; 
+            box-shadow: 0 0 25px rgba(0, 243, 255, 0.4);
+            border-color: white;
+            transform: translateY(-2px);
+        }
+
+        .theme-pill {
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .step-num {
+            background: var(--primary);
+            color: black;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8rem;
+            margin-right: 8px;
+        }
+
+        .rhyme-tag {
+            background: rgba(236, 72, 153, 0.1);
+            border: 1px solid rgba(236, 72, 153, 0.3);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            display: inline-block;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <h1 class="text-4xl md:text-6xl font-black orbitron mb-2 tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-white to-emerald-400">
+            REHU TAI 2026
+        </h1>
+        <p class="text-slate-400 marker text-lg mb-8">Our Roots • Our Voices • Our Future</p>
+        
+        <nav class="flex flex-wrap gap-3 justify-center">
+            <button class="btn-nav px-6 py-3 rounded-xl bg-slate-900 text-[10px] active" onclick="showSlide(event, 'tue')">TUE: THE HOOK</button>
+            <button class="btn-nav px-6 py-3 rounded-xl bg-slate-900 text-[10px]" onclick="showSlide(event, 'wed')">WED: BODY & PEEL</button>
+            <button class="btn-nav px-6 py-3 rounded-xl bg-slate-900 text-[10px]" onclick="showSlide(event, 'thu-reading')">THU P2: READING</button>
+            <button class="btn-nav px-6 py-3 rounded-xl bg-slate-900 text-[10px]" onclick="showSlide(event, 'thu-rap')">THU P3: RAP RECORD</button>
+            <button class="btn-nav px-6 py-3 rounded-xl bg-slate-900 text-[10px]" onclick="showSlide(event, 'fri')">FRI: SUBMIT</button>
+        </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto pb-24">
+        
+        <!-- TUESDAY: SPEECH HOOK (OBSERVATION DAY) -->
+        <div id="tue" class="slide active">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-12 w-2 bg-cyan-500 rounded-full shadow-[0_0_15px_#06b6d4]"></div>
+                <div>
+                    <h2 class="text-3xl font-bold orbitron text-cyan-400">The Hook: Catch Your Audience</h2>
+                    <span class="theme-pill bg-cyan-500/20 text-cyan-400">TUESDAY FOCUS: STARTING STRONG</span>
+                </div>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-6 mb-8">
+                <!-- I DO: MODELING -->
+                <div class="glass-card p-6 border-cyan-500/30">
+                    <span class="text-cyan-400 font-black orbitron text-[10px] uppercase tracking-widest block mb-4">Modeling (Digital World)</span>
+                    <h4 class="text-sm font-bold mb-2 uppercase text-slate-300 italic">Topic: Beyond Social Media</h4>
+                    <div class="p-4 bg-black/40 rounded-xl italic text-sm border-l-4 border-cyan-500 leading-relaxed mb-4">
+                        "Picture this: It's 2026, and you’re scrolling through a world of perfectly filtered AI faces. But when the screen goes black, who is actually looking back at you? Today, I’m challenging the idea that our worth is measured in likes, and looking at the whakapapa that actually defines us."
+                    </div>
+                    <p class="text-[10px] text-slate-400">Note: This hook is substantial. It uses <strong>Imagery</strong>, a <strong>Question</strong>, and a <strong>Purpose</strong>.</p>
+                </div>
+
+                <!-- WE DO: STARTER LIBRARY -->
+                <div class="glass-card p-6 border-yellow-500/30">
+                    <span class="text-yellow-400 font-black orbitron text-[10px] uppercase tracking-widest block mb-4">Choose Your Strategy</span>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-white/5 rounded-lg border border-white/10">
+                            <p class="text-xs font-bold text-yellow-500 mb-1 uppercase">1. The Bold Question</p>
+                            <p class="text-xs italic text-slate-300">"What if I told you that the most powerful tool you own isn’t your smartphone, but the voice your ancestors gave you?"</p>
+                        </div>
+                        <div class="p-3 bg-white/5 rounded-lg border border-white/10">
+                            <p class="text-xs font-bold text-yellow-500 mb-1 uppercase">2. The Shocking Truth</p>
+                            <p class="text-xs italic text-slate-300">"They say we are the future, yet we are the generation most likely to be shaped by an algorithm we didn't even choose."</p>
+                        </div>
+                        <div class="p-3 bg-white/5 rounded-lg border border-white/10">
+                            <p class="text-xs font-bold text-yellow-500 mb-1 uppercase">3. The Ancestral Call</p>
+                            <p class="text-xs italic text-slate-300">"My name is [Name], and I stand here not just as a student, but as the living breath of everyone who came before me."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YOU DO: TASK -->
+                <div class="glass-card p-6 border-emerald-500/30">
+                    <span class="text-emerald-400 font-black orbitron text-[10px] uppercase tracking-widest block mb-4">Your Mission</span>
+                    <p class="text-sm mb-4 font-bold">Write your Hook (3-5 sentences) based on your Choice Board topic.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2 text-xs">
+                            <span class="text-emerald-400">✔</span>
+                            <span>Must be typed in your Speech Doc by <strong>end of session.</strong></span>
+                        </div>
+                        <div class="flex items-start gap-2 text-xs">
+                            <span class="text-emerald-400">✔</span>
+                            <span>Use 1 of the 3 strategies from the middle column.</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-xs">
+                            <span class="text-emerald-400">✔</span>
+                            <span>Read it out loud—does it grab attention?</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 bg-emerald-500/10 p-4 rounded-xl border border-emerald-500/40">
+                        <p class="text-[10px] font-black uppercase text-emerald-400">Observation Goal:</p>
+                        <p class="text-[11px] leading-tight">Can you explain to an adult WHY you chose this specific hook strategy?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- WEDNESDAY: BODY & PEEL -->
+        <div id="wed" class="slide">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-12 w-2 bg-purple-500 rounded-full shadow-[0_0_15px_#a855f7]"></div>
+                <div>
+                    <h2 class="text-3xl font-bold orbitron">Building the Body</h2>
+                    <span class="theme-pill bg-purple-500/20 text-purple-400">WEDNESDAY FOCUS: 3 PEEL PARAGRAPHS</span>
+                </div>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8 mb-8">
+                <div class="glass-card p-8 border-purple-500/30">
+                    <h3 class="text-xl font-bold mb-4 text-purple-400 orbitron flex items-center">
+                        <span class="step-num">1</span> Plan Your 3 Points
+                    </h3>
+                    <p class="text-sm text-slate-300 mb-6">To reach 3 minutes, you need 3 main ideas. Use your choice board to help.</p>
+                    
+                    <div class="grid gap-3">
+                        <div class="p-3 bg-white/5 border border-white/10 rounded-lg text-xs">
+                            <span class="text-purple-400 font-bold">Paragraph 1:</span> The Personal (How this affects ME)
+                        </div>
+                        <div class="p-3 bg-white/5 border border-white/10 rounded-lg text-xs">
+                            <span class="text-purple-400 font-bold">Paragraph 2:</span> The Community (How this affects AOTEAROA)
+                        </div>
+                        <div class="p-3 bg-white/5 border border-white/10 rounded-lg text-xs">
+                            <span class="text-purple-400 font-bold">Paragraph 3:</span> The Future (How we can CHANGE it)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 border-blue-500/30">
+                    <h3 class="text-xl font-bold mb-4 text-blue-400 orbitron flex items-center">
+                        <span class="step-num">2</span> The PEEL Framework
+                    </h3>
+                    <div class="space-y-2">
+                        <div class="flex gap-4 p-2 rounded hover:bg-white/5 transition-colors">
+                            <div class="font-black text-blue-400 text-lg w-6">P</div>
+                            <div>
+                                <p class="text-xs font-bold uppercase">Point</p>
+                                <p class="text-[11px] text-slate-400 italic">"Firstly, young people are the most important voice in NZ today."</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-2 rounded hover:bg-white/5 transition-colors">
+                            <div class="font-black text-green-400 text-lg w-6">E</div>
+                            <div>
+                                <p class="text-xs font-bold uppercase">Evidence / Example</p>
+                                <p class="text-[11px] text-slate-400 italic">"For example, when students stood up for climate change, the whole country listened."</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-2 rounded hover:bg-white/5 transition-colors">
+                            <div class="font-black text-orange-400 text-lg w-6">E</div>
+                            <div>
+                                <p class="text-xs font-bold uppercase">Explanation</p>
+                                <p class="text-[11px] text-slate-400 italic">"This shows that we don't need to wait until we are adults to make a difference."</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-2 rounded hover:bg-white/5 transition-colors">
+                            <div class="font-black text-red-400 text-lg w-6">L</div>
+                            <div>
+                                <p class="text-xs font-bold uppercase">Link</p>
+                                <p class="text-[11px] text-slate-400 italic">"This is why using our voice is the first step to owning our future."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 mb-8 border-yellow-500/30 bg-yellow-500/5">
+                <h3 class="text-xl font-bold mb-4 text-yellow-400 orbitron uppercase">PEEL Examples</h3>
+                <div class="grid lg:grid-cols-3 gap-4">
+                    <div class="p-4 bg-black/30 rounded-xl border border-white/10">
+                        <p class="text-xs font-black orbitron text-cyan-400 mb-3 uppercase tracking-widest">PEEL 1: Social Media</p>
+                        <div class="space-y-2 text-[11px] leading-relaxed text-slate-300">
+                            <p><span class="font-bold text-blue-400">Point:</span> Social media creates a fake version of who we are.</p>
+                            <p><span class="font-bold text-green-400">Evidence:</span> For instance, most people spend hours editing one photo just to get likes from strangers.</p>
+                            <p><span class="font-bold text-orange-400">Explain:</span> This matters because we start to value our digital &quot;likes&quot; more than our real-life strengths.</p>
+                            <p><span class="font-bold text-red-400">Link:</span> Therefore, we must look away from the screen to find our true identity.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-black/30 rounded-xl border border-white/10">
+                        <p class="text-xs font-black orbitron text-emerald-400 mb-3 uppercase tracking-widest">PEEL 2: Whakapapa</p>
+                        <div class="space-y-2 text-[11px] leading-relaxed text-slate-300">
+                            <p><span class="font-bold text-blue-400">Point:</span> Knowing our whakapapa gives us a sense of belonging.</p>
+                            <p><span class="font-bold text-green-400">Evidence:</span> My grandfather told me our name carries the story of three generations of leaders.</p>
+                            <p><span class="font-bold text-orange-400">Explain:</span> This connection reminds me that I am part of a long line of creators, not just a user in an app.</p>
+                            <p><span class="font-bold text-red-400">Link:</span> By holding onto these stories, we stay grounded in a changing world.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-black/30 rounded-xl border border-white/10">
+                        <p class="text-xs font-black orbitron text-pink-400 mb-3 uppercase tracking-widest">PEEL 3: Youth Voice</p>
+                        <div class="space-y-2 text-[11px] leading-relaxed text-slate-300">
+                            <p><span class="font-bold text-blue-400">Point:</span> Young people have the power to speak truth to adults.</p>
+                            <p><span class="font-bold text-green-400">Evidence:</span> Schools in NZ now have student councils that actually influence how things are run.</p>
+                            <p><span class="font-bold text-orange-400">Explain:</span> When we use our voices, we show that our age doesn't limit our ability to think about our future.</p>
+                            <p><span class="font-bold text-red-400">Link:</span> Speaking up today is how we build the world we want to live in tomorrow.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 text-center border-emerald-500/30 bg-emerald-500/5">
+                <p class="text-lg marker">Task: Write <span class="text-emerald-400 text-2xl font-bold">Para 1 and Para 2</span> today using PEEL.</p>
+                <p class="text-[10px] text-slate-500 orbitron mt-2">Word count target: 250+ words total by end of session.</p>
+            </div>
+        </div>
+
+        <!-- THURSDAY P2: READING -->
+        <div id="thu-reading" class="slide">
+             <div class="flex justify-between items-center mb-8 flex-wrap gap-4">
+                <div class="flex items-center gap-4">
+                    <div class="h-12 w-2 bg-emerald-500 rounded-full shadow-[0_0_15px_#10b981]"></div>
+                    <div>
+                        <h2 class="text-3xl font-bold orbitron">Reading Rotation</h2>
+                        <span class="theme-pill bg-emerald-500/20 text-emerald-400">PANDORA'S BOX</span>
+                    </div>
+                </div>
+                <div class="glass-card px-6 py-3 border-emerald-500/30 flex items-center gap-4">
+                    <div id="timer-display" class="text-3xl font-black orbitron text-emerald-400">45:00</div>
+                    <button id="timer-btn" onclick="toggleTimer()" class="bg-emerald-500 text-black p-2 rounded-lg hover:bg-white transition-all">
+                        <svg id="play-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="glass-card p-6 border-t-4 border-cyan-500">
+                    <h4 class="font-bold text-cyan-500 mb-4 orbitron uppercase">The Text</h4>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-4 italic">"Zeus looked down with a cunning smile. He had a gift for Prometheus, or rather, for the world Prometheus loved so much..."</p>
+                    <p class="text-xs text-slate-400 mb-4">Open the Google Classroom link for the text and audio. Answer the questions in your book.</p>
+                    <a href="https://classroom.google.com/c/ODQ0NTY3MzM2Mzc1/m/ODU0MjIyMzEyMzI3/details" target="_blank" class="inline-block px-4 py-3 bg-cyan-600 hover:bg-cyan-500 text-white rounded-xl text-xs font-bold orbitron transition-all">OPEN TEXT + AUDIO</a>
+                </div>
+                <div class="glass-card p-6 border-t-4 border-emerald-500">
+                    <h4 class="font-bold text-emerald-500 mb-4 orbitron uppercase">Analysis Questions</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex gap-3 border-b border-white/5 pb-2">
+                            <span class="text-emerald-500 font-bold">1.</span> 
+                            <span>What character trait caused Pandora to open the jar? Was it a weakness or a strength?</span>
+                        </li>
+                        <li class="flex gap-3 border-b border-white/5 pb-2">
+                            <span class="text-emerald-500 font-bold">2.</span> 
+                            <span>List 3 'evils' that flew out of the box and 1 thing that stayed.</span>
+                        </li>
+                        <li class="flex gap-3 border-b border-white/5 pb-2">
+                            <span class="text-emerald-500 font-bold">3.</span> 
+                            <span>How does this story link to our 'Our Future' speech theme?</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- THURSDAY P3: RAP -->
+        <div id="thu-rap" class="slide">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-12 w-2 bg-pink-500 rounded-full shadow-[0_0_15px_#ec4899]"></div>
+                <div>
+                    <h2 class="text-3xl font-bold orbitron">Rap & Record</h2>
+                    <span class="theme-pill bg-pink-500/20 text-pink-400">VOICE & IDENTITY</span>
+                </div>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-6">
+                <!-- RHYME BANK -->
+                <div class="glass-card p-6 border-pink-500/30">
+                    <h3 class="text-xs font-black orbitron text-pink-500 mb-4 uppercase tracking-widest">The Rhyme Bank</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-[10px] text-slate-500 font-bold uppercase mb-2">Roots / Identity</p>
+                            <div class="flex flex-wrap">
+                                <span class="rhyme-tag">Roots</span> <span class="rhyme-tag">Truths</span> <span class="rhyme-tag">Youth</span> <span class="rhyme-tag">Proofs</span>
+                                <span class="rhyme-tag">Stand</span> <span class="rhyme-tag">Land</span> <span class="rhyme-tag">Hand</span> <span class="rhyme-tag">Planned</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-slate-500 font-bold uppercase mb-2">Voice / Belief</p>
+                            <div class="flex flex-wrap">
+                                <span class="rhyme-tag">Voice</span> <span class="rhyme-tag">Choice</span> <span class="rhyme-tag">Rejoice</span>
+                                <span class="rhyme-tag">Speak</span> <span class="rhyme-tag">Peak</span> <span class="rhyme-tag">Unique</span> <span class="rhyme-tag">Seek</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-slate-500 font-bold uppercase mb-2">Future / Change</p>
+                            <div class="flex flex-wrap">
+                                <span class="rhyme-tag">Future</span> <span class="rhyme-tag">View her</span> <span class="rhyme-tag">Newer</span>
+                                <span class="rhyme-tag">Light</span> <span class="rhyme-tag">Bright</span> <span class="rhyme-tag">Fight</span> <span class="rhyme-tag">Right</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-pink-500/10 rounded-lg border border-pink-500/20">
+                        <p class="text-[10px] font-bold text-pink-400 uppercase mb-1">Rhyme Pro-Tip:</p>
+                        <p class="text-[11px] text-slate-300 italic">"Slant rhymes" (like 'Roots' and 'Truths') work great for rap!</p>
+                    </div>
+                </div>
+
+                <!-- SAMPLE BARS -->
+                <div class="glass-card p-6 border-indigo-500/30">
+                    <h3 class="text-xs font-black orbitron text-indigo-400 mb-4 uppercase tracking-widest">Bars Gallery</h3>
+                    <div class="space-y-6">
+                        <div class="border-l-2 border-indigo-500 pl-4">
+                            <p class="text-[10px] text-indigo-400 font-bold mb-1">Example A: The Whakapapa Flow</p>
+                            <p class="text-sm italic marker leading-snug">"Deep in the soil, my <span class="text-white">roots</span> are found,<br>Ancestors' voices in every <span class="text-white">sound</span>.<br>I’m the map of the stars and the dust of the <span class="text-white">ground</span>."</p>
+                        </div>
+                        <div class="border-l-2 border-emerald-500 pl-4">
+                            <p class="text-[10px] text-emerald-400 font-bold mb-1">Example B: The Tech & Voice Flow</p>
+                            <p class="text-sm italic marker leading-snug">"Screen time high, but the signal is <span class="text-white">weak</span>,<br>Searching for truth in the data we <span class="text-white">seek</span>.<br>I’m more than a profile, hear when I <span class="text-white">speak</span>."</p>
+                        </div>
+                        <div class="border-l-2 border-orange-500 pl-4">
+                            <p class="text-[10px] text-orange-400 font-bold mb-1">Example C: The Future Flow</p>
+                            <p class="text-sm italic marker leading-snug">"The world is changing, the pressure is <span class="text-white">tight</span>,<br>But we’re the ones who are holding the <span class="text-white">light</span>.<br>2026, yeah, we’re doing it <span class="text-white">right</span>."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STUDENT ACTIONS -->
+                <div class="glass-card p-6 border-white/20">
+                    <h3 class="text-xs font-black orbitron text-white mb-4 uppercase tracking-widest">Your Turn</h3>
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 mb-6">
+                        <p class="text-[10px] font-black orbitron text-pink-400 mb-2 uppercase tracking-widest">What does AABB look like?</p>
+                        <p class="text-[11px] text-slate-300 mb-3">AABB means lines <strong>1 and 2 rhyme</strong>, then lines <strong>3 and 4 rhyme</strong>.</p>
+                        <div class="grid grid-cols-4 gap-2 text-center text-[10px] font-black orbitron mb-3">
+                            <span class="bg-pink-500/20 text-pink-300 py-2 rounded">A</span>
+                            <span class="bg-pink-500/20 text-pink-300 py-2 rounded">A</span>
+                            <span class="bg-indigo-500/20 text-indigo-300 py-2 rounded">B</span>
+                            <span class="bg-indigo-500/20 text-indigo-300 py-2 rounded">B</span>
+                        </div>
+                        <div class="border-l-2 border-pink-500 pl-4">
+                            <p class="text-[10px] text-slate-500 font-bold uppercase mb-1">Example:</p>
+                            <p class="text-sm italic marker leading-snug">I stand with my <span class="text-white">roots</span>, speaking my <span class="text-white">truth</span>,<br>Carrying the dreams of our fearless <span class="text-white">youth</span>.<br>My voice shines bright like a guiding <span class="text-white">light</span>,<br>Building our future and doing what is <span class="text-white">right</span>.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-white/5 rounded-lg">
+                            <p class="text-[11px] font-bold text-slate-400 mb-2">Step 1: Practice With a Beat</p>
+                            <button id="rap-beat-btn" onclick="toggleRapBeat()" class="w-full text-center py-3 bg-pink-600 hover:bg-pink-500 rounded-lg text-xs font-bold orbitron transition-all mb-2">▶ PLAY PRACTICE BEAT</button>
+                            <a href="https://musiclab.chromeexperiments.com/Song-Maker/" target="_blank" class="block text-center py-3 bg-indigo-600 hover:bg-indigo-500 rounded-lg text-xs font-bold orbitron transition-all">OPEN SONG MAKER</a>
+                            <p class="text-[9px] text-slate-500 mt-2 italic">Use the beat to practise your 4 lines out loud before recording.</p>
+                        </div>
+                        <div class="p-3 bg-white/5 rounded-lg">
+                            <p class="text-[11px] font-bold text-slate-400 mb-2">Step 2: Write 4 Lines</p>
+                            <p class="text-[10px] text-slate-500">Pick a keyword from the Rhyme Bank to end your lines.</p>
+                        </div>
+                        <div class="p-3 bg-white/5 rounded-lg">
+                            <p class="text-[11px] font-bold text-slate-400 mb-2">Step 3: Record</p>
+                            <p class="text-[10px] text-slate-500 italic">Don't overthink it—just catch the rhythm.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FRIDAY: SUBMIT -->
+        <div id="fri" class="slide">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-12 w-2 bg-orange-500 rounded-full shadow-[0_0_15px_#f97316]"></div>
+                <div>
+                    <h2 class="text-3xl font-bold orbitron uppercase text-orange-500">Drafting Checklist</h2>
+                    <span class="theme-pill bg-orange-500/20 text-orange-400">SAVE YOUR SPEECH DRAFT</span>
+                </div>
+            </div>
+            
+            <div class="max-w-2xl mx-auto glass-card p-10 text-center border-orange-500/30">
+                <h3 class="text-3xl font-black orbitron text-orange-500 mb-6">DRAFTING CHECKLIST</h3>
+                <div class="text-left space-y-6 mb-8">
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl">
+                        <input type="checkbox" class="w-6 h-6 rounded border-orange-500 mt-1"> 
+                        <div>
+                            <p class="font-bold">The Hook</p>
+                            <p class="text-xs text-slate-400 italic">The Hook (3-5 sentences) is complete?</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl">
+                        <input type="checkbox" class="w-6 h-6 rounded border-orange-500 mt-1"> 
+                        <div>
+                            <p class="font-bold">PEEL Paragraph 1</p>
+                            <p class="text-xs text-slate-400 italic">PEEL Paragraph 1 is finished?</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl">
+                        <input type="checkbox" class="w-6 h-6 rounded border-orange-500 mt-1"> 
+                        <div>
+                            <p class="font-bold">PEEL Paragraph 2</p>
+                            <p class="text-xs text-slate-400 italic">PEEL Paragraph 2 is finished?</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl">
+                        <input type="checkbox" class="w-6 h-6 rounded border-orange-500 mt-1"> 
+                        <div>
+                            <p class="font-bold">PEEL Paragraph 3</p>
+                            <p class="text-xs text-slate-400 italic">PEEL Paragraph 3 is finished?</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl">
+                        <input type="checkbox" class="w-6 h-6 rounded border-orange-500 mt-1"> 
+                        <div>
+                            <p class="font-bold">Pandora's Box Reading</p>
+                            <p class="text-xs text-slate-400 italic">Complete Pandora's Box reading?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-8 bg-orange-500/10 p-4 rounded-xl border border-orange-500/40">
+                    <p class="text-sm marker text-orange-300">We will work on the Closing next week!</p>
+                </div>
+                <button onclick="window.open('https://classroom.google.com/c/ODQ0NTY3MzM2Mzc1/a/ODYzODM3OTI3NDky/details', '_blank')" class="w-full py-5 bg-orange-600 hover:bg-orange-500 text-white rounded-2xl font-black orbitron shadow-lg transform hover:scale-105 transition-all">
+                    SAVE DRAFT TO GOOGLE CLASSROOM
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="fixed bottom-0 left-0 right-0 p-4 bg-black/80 backdrop-blur-md border-t border-white/10 z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center text-[10px] uppercase orbitron tracking-widest text-slate-400">
+            <span>Room 5 • Humanities • 2026</span>
+            <span id="live-time" class="text-cyan-400">00:00:00</span>
+        </div>
+    </footer>
+
+    <script>
+        function showSlide(event, id) {
+            document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+            const target = document.getElementById(id);
+            if(target) target.classList.add('active');
+            document.querySelectorAll('.btn-nav').forEach(b => b.classList.remove('active'));
+            if(event) event.currentTarget.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        setInterval(() => {
+            const now = new Date();
+            document.getElementById('live-time').innerText = now.toLocaleTimeString();
+        }, 1000);
+
+        let timerSeconds = 45 * 60;
+        let timerInterval = null;
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(timerSeconds / 60);
+            const secs = timerSeconds % 60;
+            document.getElementById('timer-display').innerText = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+        }
+
+        function toggleTimer() {
+            const btn = document.getElementById('timer-btn');
+            if (timerInterval) {
+                clearInterval(timerInterval);
+                timerInterval = null;
+                btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
+            } else {
+                timerInterval = setInterval(() => {
+                    if (timerSeconds > 0) {
+                        timerSeconds--;
+                        updateTimerDisplay();
+                    } else {
+                        clearInterval(timerInterval);
+                        timerInterval = null;
+                        btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>';
+                    }
+                }, 1000);
+                btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+            }
+        }
+
+
+        let rapBeatPlaying = false;
+        let rapBeatInterval = null;
+        let rapBeatStep = 0;
+        let rapAudioCtx = null;
+
+        function ensureRapAudio() {
+            if (!rapAudioCtx) {
+                rapAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (rapAudioCtx.state === 'suspended') {
+                rapAudioCtx.resume();
+            }
+        }
+
+        function playKick(time) {
+            const osc = rapAudioCtx.createOscillator();
+            const gain = rapAudioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(120, time);
+            osc.frequency.exponentialRampToValueAtTime(45, time + 0.12);
+            gain.gain.setValueAtTime(0.8, time);
+            gain.gain.exponentialRampToValueAtTime(0.001, time + 0.18);
+            osc.connect(gain).connect(rapAudioCtx.destination);
+            osc.start(time);
+            osc.stop(time + 0.2);
+        }
+
+        function playSnare(time) {
+            const bufferSize = rapAudioCtx.sampleRate * 0.12;
+            const buffer = rapAudioCtx.createBuffer(1, bufferSize, rapAudioCtx.sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+            const noise = rapAudioCtx.createBufferSource();
+            noise.buffer = buffer;
+            const filter = rapAudioCtx.createBiquadFilter();
+            filter.type = 'highpass';
+            filter.frequency.value = 1500;
+            const gain = rapAudioCtx.createGain();
+            gain.gain.setValueAtTime(0.35, time);
+            gain.gain.exponentialRampToValueAtTime(0.001, time + 0.12);
+            noise.connect(filter).connect(gain).connect(rapAudioCtx.destination);
+            noise.start(time);
+            noise.stop(time + 0.13);
+        }
+
+        function playHat(time) {
+            const bufferSize = rapAudioCtx.sampleRate * 0.04;
+            const buffer = rapAudioCtx.createBuffer(1, bufferSize, rapAudioCtx.sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+            const noise = rapAudioCtx.createBufferSource();
+            noise.buffer = buffer;
+            const filter = rapAudioCtx.createBiquadFilter();
+            filter.type = 'highpass';
+            filter.frequency.value = 7000;
+            const gain = rapAudioCtx.createGain();
+            gain.gain.setValueAtTime(0.12, time);
+            gain.gain.exponentialRampToValueAtTime(0.001, time + 0.04);
+            noise.connect(filter).connect(gain).connect(rapAudioCtx.destination);
+            noise.start(time);
+            noise.stop(time + 0.05);
+        }
+
+        function playRapBeatStep() {
+            const now = rapAudioCtx.currentTime;
+            playHat(now);
+            if (rapBeatStep === 0 || rapBeatStep === 4 || rapBeatStep === 6) playKick(now);
+            if (rapBeatStep === 2 || rapBeatStep === 5) playSnare(now);
+            rapBeatStep = (rapBeatStep + 1) % 8;
+        }
+
+        function toggleRapBeat() {
+            const btn = document.getElementById('rap-beat-btn');
+            ensureRapAudio();
+            if (rapBeatPlaying) {
+                clearInterval(rapBeatInterval);
+                rapBeatInterval = null;
+                rapBeatPlaying = false;
+                btn.innerText = '▶ PLAY PRACTICE BEAT';
+                btn.classList.remove('bg-emerald-600', 'hover:bg-emerald-500');
+                btn.classList.add('bg-pink-600', 'hover:bg-pink-500');
+            } else {
+                rapBeatStep = 0;
+                playRapBeatStep();
+                rapBeatInterval = setInterval(playRapBeatStep, 300);
+                rapBeatPlaying = true;
+                btn.innerText = '⏸ PAUSE PRACTICE BEAT';
+                btn.classList.remove('bg-pink-600', 'hover:bg-pink-500');
+                btn.classList.add('bg-emerald-600', 'hover:bg-emerald-500');
+            }
+        }
+
+    </script>
+</body>
+</html>
